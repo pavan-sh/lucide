@@ -16,5 +16,10 @@
   "categories": [
     "brands",
     "development"
+  ],
+  "aliases": [
+    {
+      "name": "git-hub"
+    }
   ]
 }
