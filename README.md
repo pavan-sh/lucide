@@ -55,7 +55,7 @@ Visit [Figma community page](https://www.figma.com/community/plugin/939567362549
 
 For more info on how to contribute please see the [contribution guidelines](https://github.com/lucide-icons/lucide/blob/main/CONTRIBUTING.md).
 
-Caught a mistake or want to contribute to the documentation? [Edit this page on Github](https://github.com/lucide-icons/lucide/blob/main/README.md)
+Caught a mistake or want to contribute to the documentation? [Edit this page on GitHub](https://github.com/lucide-icons/lucide/blob/main/README.md)
 
 ## About brand logos
 

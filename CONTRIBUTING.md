@@ -209,7 +209,7 @@ Feel free to write, adjust or add new markdown files to improve our documentatio
 
 ## Support
 
-If you need any help or have problems with you contribution. Please don't hesitate to contact the Lucide Community, you can find us on [Github](https://github.com/lucide-icons/lucide) and [Discord](https://discord.gg/EH6nSts).
+If you need any help or have problems with you contribution. Please don't hesitate to contact the Lucide Community, you can find us on [GitHub](https://github.com/lucide-icons/lucide) and [Discord](https://discord.gg/EH6nSts).
 
 ## Credits
 
